@@ -1,0 +1,130 @@
+
+/* Paleta de colores */
+:root {
+  --primary-color: #2ecc71;
+  --primary-dark: #27ae60;
+  --accent-color: #34495e;
+  --background-color: #f9f9f9;
+  --white: #ffffff;
+  --gray-light: #ecf0f1;
+  --gray-border: #dcdcdc;
+  --text-color: #2c3e50;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-color);
+  margin: 0;
+  padding: 20px;
+  color: var(--text-color);
+}
+
+.container {
+  max-width: 960px;
+  margin: auto;
+  background: var(--white);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: var(--accent-color);
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+/* Botones */
+button,
+.btn {
+  padding: 10px 16px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: #fff;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-warning {
+  background-color: #f39c12;
+}
+
+.btn-warning:hover {
+  background-color: #d68910;
+}
+
+.btn-danger {
+  background-color: #e74c3c;
+}
+
+.btn-danger:hover {
+  background-color: #c0392b;
+}
+
+button:hover,
+.btn:hover {
+  filter: brightness(1.05);
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table th,
+table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gray-border);
+  text-align: left;
+}
+
+table th {
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: 600;
+}
+
+table tr:nth-child(even) {
+  background-color: var(--gray-light);
+}
+
+table td button {
+  margin-right: 5px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="tel"],
+input[type="hidden"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid var(--gray-border);
+  border-radius: 6px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+.modal-body input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px rgba(46, 204, 113, 0.4);
+  outline: none;
+}

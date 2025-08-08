@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestión de Clientes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="container py-5">
+    <h1 class="mb-4 text-center">Gestión de Clientes</h1>
+    <div class="d-flex justify-content-end mb-3">
+      <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalCrearCliente">Añadir Cliente</button>
+    </div>
+
+    <table class="table table-hover">
+      <thead class="table-primary">
+        <tr>
+          <th>CI</th>
+          <th>Nombres</th>
+          <th>Apellidos</th>
+          <th>Contacto</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaClientes"></tbody>
+    </table>
+  </div>
+
+<!-- Modal Crear -->
+<div class="modal fade" id="modalCrearCliente" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <form class="modal-content" id="formCliente">
+      <div class="modal-header">
+        <h5 class="modal-title">Crear Cliente</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input id="ci_client" class="form-control mb-2" placeholder="CI" required>
+        <input id="name_client" class="form-control mb-2" placeholder="Nombres" required>
+        <input id="lastname_client" class="form-control mb-2" placeholder="Apellidos" required>
+        <input id="contact_client" class="form-control mb-2" placeholder="Contacto" required>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Guardar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<!-- Modal Editar -->
+<div class="modal fade" id="modalEditarCliente" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <form class="modal-content" id="formEditar">
+      <div class="modal-header">
+        <h5 class="modal-title">Editar Cliente</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="edit_id_client">
+        <input id="edit_ci_client" class="form-control mb-2" placeholder="CI" required>
+        <input id="edit_name_client" class="form-control mb-2" placeholder="Nombres" required>
+        <input id="edit_lastname_client" class="form-control mb-2" placeholder="Apellidos" required>
+        <input id="edit_contact_client" class="form-control mb-2" placeholder="Contacto" required>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <button type="submit" class="btn btn-success">Guardar Cambios</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
